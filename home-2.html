@@ -41,6 +41,9 @@
             </div>
           </li>
           <li class="nav-item">
+            <a href="about.html" class="nav-link">About Us</a>
+          </li>
+          <li class="nav-item">
             <a href="inventory.html" class="nav-link">Inventory</a>
           </li>
           <li class="nav-item">
@@ -65,27 +68,66 @@
           </button>
           <button id="rtl-toggle-btn" class="theme-toggle-btn" aria-label="Toggle RTL Layout">RTL</button>
           <a href="login.html" class="btn btn-secondary btn-sm d-none d-md-inline-flex">Login</a>
-          <a href="signup.html" class="btn btn-highlight btn-sm glow-btn"><i class="bi bi-person-plus"></i> Signup</a>
+          <a href="signup.html" class="btn btn-highlight btn-sm glow-btn">Signup</a>
         </div>
       </div>
     </div>
   </header>
 
   <!-- Alternative Hero Section with Slideshow / Video glow style -->
-  <section class="hero-sec"
-    style="background: radial-gradient(circle at 10% 20%, rgba(6, 182, 212, 0.05) 0%, transparent 60%);">
+  <section class="hero-sec">
     <div class="grid-dot-pattern"></div>
     <div class="container relative-z-2">
       <div class="row align-items-center gy-5">
         <div class="col-lg-6 order-last order-lg-first">
           <div class="card glass-panel glow-card fade-up-init p-2" style="border-radius: var(--card-radius);">
-            <div class="card-img-wrapper" style="border-radius: var(--card-radius); aspect-ratio: 16/10;">
-              <img src="assets/images/inventory/billboard-highway.png" alt="Highway Billboard Placements"
-                class="card-img"
-                onerror="this.src='data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%22800%22 height=%22500%22 style=%22background:%230b1120;%22><text x=%2250%25%22 y=%2250%25%22 fill=%22%2338bdf8%22 font-size=%2224%22 font-family=%22sans-serif%22 text-anchor=%22middle%22>Highway Billboard Network</text></svg>'">
-              <div
-                style="position: absolute; top: 15px; right: 15px; background: rgba(37,99,235,0.9); color: white; padding: 0.25rem 0.75rem; border-radius: 20px; font-size: 0.75rem; font-weight: 500;">
-                HIGHWAY INTERCHANGE A1
+            <div class="card-img-wrapper" style="border-radius: var(--card-radius); aspect-ratio: 16/10; background: linear-gradient(135deg, #090d16 0%, #111827 100%); display: flex; flex-direction: column; padding: 1.5rem; justify-content: space-between; overflow: hidden; position: relative;">
+              <div class="grid-dot-pattern" style="opacity: 0.15;"></div>
+              
+              <!-- Mock Header -->
+              <div class="d-flex justify-content-between align-items-center mb-3" style="position: relative; z-index: 2;">
+                <div class="d-flex align-items-center gap-2">
+                  <i class="bi bi-compass-fill" style="color: var(--accent-color); font-size: 1rem;"></i>
+                  <span style="font-size: 0.75rem; color: var(--text-secondary); font-family: monospace; letter-spacing: 0.5px;">active_discovery_map_v2</span>
+                </div>
+                <span class="badge" style="background: rgba(37,99,235,0.15); color: #60A5FA; font-size: 0.7rem; border-radius: 4px; padding: 0.3rem 0.6rem; font-weight: 600;">LA / NYC CONNECTED</span>
+              </div>
+
+              <!-- Main Interactive Map Discover Info -->
+              <div class="row g-3" style="flex-grow: 1; position: relative; z-index: 2; margin: 0;">
+                <!-- Left stats/coords (col-6) -->
+                <div class="col-6" style="padding-left: 0; display: flex; flex-direction: column; gap: 0.5rem; justify-content: center;">
+                  <div class="p-3" style="background: rgba(255,255,255,0.02); border: 1px solid rgba(255,255,255,0.06); border-radius: 8px;">
+                    <div style="font-size: 0.6rem; color: var(--text-secondary); text-transform: uppercase; letter-spacing: 0.5px;">Active Hotspots</div>
+                    <div style="font-size: 1.1rem; font-weight: 700; color: var(--text-primary); margin-top: 0.15rem;">124 Locations</div>
+                  </div>
+                  <div class="p-3" style="background: rgba(255,255,255,0.02); border: 1px solid rgba(255,255,255,0.06); border-radius: 8px;">
+                    <div style="font-size: 0.6rem; color: var(--text-secondary); text-transform: uppercase; letter-spacing: 0.5px;">Avg Daily Traffic</div>
+                    <div style="font-size: 1.1rem; font-weight: 700; color: #34A853; margin-top: 0.15rem;">89K cars/day</div>
+                  </div>
+                </div>
+
+                <!-- Right Radar Graph (col-6) -->
+                <div class="col-6" style="padding-right: 0; display: flex; align-items: center; justify-content: center; position: relative;">
+                  <div style="width: 130px; height: 130px; border-radius: 50%; border: 1px dashed rgba(255,255,255,0.1); display: flex; align-items: center; justify-content: center; position: relative; background: rgba(56,189,248,0.02);">
+                    <div style="width: 80px; height: 80px; border-radius: 50%; border: 1px dashed rgba(255,255,255,0.15); display: flex; align-items: center; justify-content: center;">
+                      <div style="width: 30px; height: 30px; border-radius: 50%; background: radial-gradient(circle, rgba(56,189,248,0.4) 0%, transparent 80%); display: flex; align-items: center; justify-content: center;">
+                        <div style="width: 8px; height: 8px; border-radius: 50%; background-color: #38BDF8; box-shadow: 0 0 10px #38BDF8;"></div>
+                      </div>
+                    </div>
+                    <!-- Pulsing ring animations -->
+                    <div class="pulsing-dot" style="position: absolute; top: 20%; left: 80%;"></div>
+                    <div class="pulsing-dot" style="position: absolute; top: 70%; left: 15%;"></div>
+                    <!-- Sweep indicator line -->
+                    <div style="position: absolute; width: 50%; height: 2px; background: linear-gradient(90deg, #38BDF8, transparent); top: 50%; left: 50%; transform-origin: left center; transform: rotate(45deg); opacity: 0.6;"></div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Footer Coordinates Status -->
+              <div class="d-flex justify-content-between align-items-center mt-3 pt-2" style="border-top: 1px solid rgba(255,255,255,0.05); position: relative; z-index: 2; font-size: 0.7rem; color: var(--text-secondary);">
+                <span><i class="bi bi-geo-alt-fill" style="color: #38BDF8;"></i> Live GPS Feeds Active</span>
+                <span>Audit standard: Geopath Certified</span>
               </div>
             </div>
           </div>
@@ -143,7 +185,7 @@
       <div class="row g-4">
         <div class="col-lg-4">
           <div class="d-flex flex-column gap-3">
-            <div class="card p-3 map-hotspot-card active-spot" data-coords="34.0928, -118.3287"
+            <div class="card p-3 map-hotspot-card active-spot" data-coords="34.0928, -118.3287" data-map-url="https://maps.google.com/maps?q=Sunset%20Blvd,%20Los%20Angeles,%20CA&t=&z=13&ie=UTF8&iwloc=&output=embed"
               style="cursor: pointer; transition: var(--transition);">
               <div class="d-flex justify-content-between align-items-center">
                 <h5 class="m-0">Sunset Blvd Corridor</h5>
@@ -154,7 +196,7 @@
                 Traffic: 95K cars/day | 3 Digital screens available.</p>
             </div>
 
-            <div class="card p-3 map-hotspot-card" data-coords="40.7580, -73.9855"
+            <div class="card p-3 map-hotspot-card" data-coords="40.7580, -73.9855" data-map-url="https://maps.google.com/maps?q=Times%20Square,%20New%20York,%20NY&t=&z=13&ie=UTF8&iwloc=&output=embed"
               style="cursor: pointer; transition: var(--transition);">
               <div class="d-flex justify-content-between align-items-center">
                 <h5 class="m-0">Times Square Hub</h5>
@@ -165,7 +207,7 @@
                 Traffic: 380K pedest./day | 5 screens available.</p>
             </div>
 
-            <div class="card p-3 map-hotspot-card" data-coords="41.8818, -87.6231"
+            <div class="card p-3 map-hotspot-card" data-coords="41.8818, -87.6231" data-map-url="https://maps.google.com/maps?q=Michigan%20Avenue%20Bridge,%20Chicago,%20IL&t=&z=13&ie=UTF8&iwloc=&output=embed"
               style="cursor: pointer; transition: var(--transition);">
               <div class="d-flex justify-content-between align-items-center">
                 <h5 class="m-0">Michigan Avenue Bridge</h5>
@@ -178,34 +220,21 @@
           </div>
         </div>
         <div class="col-lg-8">
-          <div class="map-canvas-container" style="border: 1px solid var(--border-color);">
-            <!-- Mock Vector Map Graphic with glowing dots -->
-            <div class="grid-dot-pattern"></div>
-            <div
-              style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; background: radial-gradient(circle at 50% 50%, rgba(37, 99, 235, 0.08) 0%, transparent 70%); display: flex; align-items: center; justify-content: center;">
-              <!-- Fake stylized vector continent map layout in background using inline SVG -->
-              <svg width="100%" height="100%" viewBox="0 0 800 450" style="opacity: 0.25;">
-                <path d="M150 110 Q190 70, 240 100 T340 120 T440 80 T540 120 T640 100" fill="none"
-                  stroke="var(--text-secondary)" stroke-width="1.5" stroke-dasharray="5 5" />
-                <path d="M100 250 Q200 200, 300 270 T500 240 T700 280" fill="none" stroke="var(--text-secondary)"
-                  stroke-width="1.5" stroke-dasharray="5 5" />
-                <!-- US Map outlines representation -->
-                <path
-                  d="M120 180 L200 120 L280 130 L350 100 L440 130 L550 110 L680 140 L700 200 L650 280 L580 290 L520 250 L420 320 L280 300 L180 320 L120 280 Z"
-                  fill="rgba(255,255,255,0.02)" stroke="var(--border-color)" stroke-width="2" />
-              </svg>
-
-              <!-- Hotspot marker tags -->
-              <div style="position: absolute; top: 40%; left: 35%;" class="map-marker-pin pulsing-dot"></div>
-              <div style="position: absolute; top: 32%; left: 68%;" class="map-marker-pin pulsing-dot"></div>
-              <div style="position: absolute; top: 36%; left: 52%;" class="map-marker-pin pulsing-dot"></div>
-            </div>
-
-            <div class="map-card-floating card glass-panel p-3">
+          <div class="map-canvas-container" style="border: 1px solid var(--border-color); height: 400px; position: relative; overflow: hidden; border-radius: var(--card-radius); background: #020617;">
+            <iframe id="google-map-iframe" 
+                    src="https://maps.google.com/maps?q=Sunset%20Blvd,%20Los%20Angeles,%20CA&t=&z=13&ie=UTF8&iwloc=&output=embed" 
+                    width="100%" 
+                    height="100%" 
+                    style="border:0;" 
+                    allowfullscreen="" 
+                    loading="lazy" 
+                    referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+            
+            <div class="map-card-floating card glass-panel p-3" style="position: absolute; bottom: 15px; left: 15px; border: 1px solid var(--border-color); background: rgba(15,23,42,0.85); backdrop-filter: blur(8px); z-index: 10;">
               <div class="d-flex align-items-center gap-2">
                 <i class="bi bi-geo-alt-fill" style="color: var(--accent-color);"></i>
-                <span style="font-size: 0.85rem; font-weight: 500;">Selected Coordinates: <span
-                    id="current-coordinate-span" style="color: var(--accent-color);">34.0928, -118.3287</span></span>
+                <span style="font-size: 0.85rem; font-weight: 500; color: #FFFFFF;">Selected Coordinates: <span id="current-coordinate-span" style="color: var(--accent-color); font-family: monospace;">34.0928, -118.3287</span></span>
               </div>
             </div>
           </div>
@@ -220,21 +249,50 @@
       <span
         style="font-size: 0.8rem; font-weight: 500; color: var(--text-muted); text-transform: uppercase; letter-spacing: 2px;">TRUSTED
         BY WORLD-CLASS BRANDS</span>
-      <div class="row g-4 align-items-center justify-content-center mt-3" style="opacity: 0.65;">
-        <div class="col-4 col-md-2">
-          <h4 style="font-family: var(--font-heading);">SPHERE</h4>
+      <div class="row g-4 align-items-center justify-content-center mt-4" style="opacity: 0.75;">
+        <div class="col-6 col-sm-4 col-md-2 d-flex justify-content-center">
+          <div style="display: flex; flex-direction: column; align-items: center; gap: 0.5rem;">
+            <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="color: var(--text-muted);">
+              <circle cx="12" cy="12" r="10" />
+              <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10M8 12a15.3 15.3 0 0 1 4-10 15.3 15.3 0 0 1 4 10" stroke-opacity="0.5"/>
+            </svg>
+            <span style="font-family: var(--font-heading); font-size: 0.8rem; font-weight: 700; color: var(--text-muted); letter-spacing: 1.5px; text-transform: uppercase;">Sphere</span>
+          </div>
         </div>
-        <div class="col-4 col-md-2">
-          <h4 style="font-family: var(--font-heading);">NEXUS</h4>
+        <div class="col-6 col-sm-4 col-md-2 d-flex justify-content-center">
+          <div style="display: flex; flex-direction: column; align-items: center; gap: 0.5rem;">
+            <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="color: var(--text-muted);">
+              <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5" />
+            </svg>
+            <span style="font-family: var(--font-heading); font-size: 0.8rem; font-weight: 700; color: var(--text-muted); letter-spacing: 1.5px; text-transform: uppercase;">Nexus</span>
+          </div>
         </div>
-        <div class="col-4 col-md-2">
-          <h4 style="font-family: var(--font-heading);">VERTEX</h4>
+        <div class="col-6 col-sm-4 col-md-2 d-flex justify-content-center">
+          <div style="display: flex; flex-direction: column; align-items: center; gap: 0.5rem;">
+            <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="color: var(--text-muted);">
+              <path d="m3 21 9-18 9 18H3z" />
+              <path d="m21 21-9-9-9 9" stroke-opacity="0.5" />
+            </svg>
+            <span style="font-family: var(--font-heading); font-size: 0.8rem; font-weight: 700; color: var(--text-muted); letter-spacing: 1.5px; text-transform: uppercase;">Vertex</span>
+          </div>
         </div>
-        <div class="col-4 col-md-2">
-          <h4 style="font-family: var(--font-heading);">APEX</h4>
+        <div class="col-6 col-sm-4 col-md-2 d-flex justify-content-center">
+          <div style="display: flex; flex-direction: column; align-items: center; gap: 0.5rem;">
+            <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="color: var(--text-muted);">
+              <path d="M4 15l8-8 8 8M4 20l8-8 8 8" />
+            </svg>
+            <span style="font-family: var(--font-heading); font-size: 0.8rem; font-weight: 700; color: var(--text-muted); letter-spacing: 1.5px; text-transform: uppercase;">Apex</span>
+          </div>
         </div>
-        <div class="col-4 col-md-2">
-          <h4 style="font-family: var(--font-heading);">ACME</h4>
+        <div class="col-6 col-sm-4 col-md-2 d-flex justify-content-center">
+          <div style="display: flex; flex-direction: column; align-items: center; gap: 0.5rem;">
+            <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="color: var(--text-muted);">
+              <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z" />
+              <polyline points="3.27 6.96 12 12.01 20.73 6.96" />
+              <line x1="12" y1="22.08" x2="12" y2="12" stroke-opacity="0.5"/>
+            </svg>
+            <span style="font-family: var(--font-heading); font-size: 0.8rem; font-weight: 700; color: var(--text-muted); letter-spacing: 1.5px; text-transform: uppercase;">Acme</span>
+          </div>
         </div>
       </div>
     </div>
@@ -267,10 +325,9 @@
               programmatic triggers allows to swap creatives based on weather changes."
             </p>
             <div class="d-flex align-items-center gap-3 mt-auto">
-              <div
-                style="width: 48px; height: 48px; border-radius: 50%; background: linear-gradient(135deg, var(--accent-color) 0%, var(--highlight-color) 100%); display: flex; align-items: center; justify-content: center; font-weight: 500; color: #020617; font-family: var(--font-heading); font-size: 0.9rem;">
-                MS
-              </div>
+              <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=120&h=120&q=80" 
+                   alt="Marcus Sterling" 
+                   style="width: 48px; height: 48px; border-radius: 50%; object-fit: cover; border: 2px solid var(--accent-color);">
               <div>
                 <h5 style="margin: 0; font-size: 0.95rem; font-family: var(--font-heading); font-weight: 500;">Marcus
                   Sterling</h5>
@@ -295,10 +352,9 @@
               provided GPS-audited plays and dynamic traffic logs. Highly recommend for enterprise."
             </p>
             <div class="d-flex align-items-center gap-3 mt-auto">
-              <div
-                style="width: 48px; height: 48px; border-radius: 50%; background: linear-gradient(135deg, var(--accent-color) 0%, var(--highlight-color) 100%); display: flex; align-items: center; justify-content: center; font-weight: 500; color: #020617; font-family: var(--font-heading); font-size: 0.9rem;">
-                SK
-              </div>
+              <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=120&h=120&q=80" 
+                   alt="Sarah Jenkins" 
+                   style="width: 48px; height: 48px; border-radius: 50%; object-fit: cover; border: 2px solid var(--accent-color);">
               <div>
                 <h5 style="margin: 0; font-size: 0.95rem; font-family: var(--font-heading); font-weight: 500;">Sarah
                   Jenkins</h5>
@@ -324,10 +380,9 @@
               Working with their creative strategists made Vinyl installation and compliance verification simple."
             </p>
             <div class="d-flex align-items-center gap-3 mt-auto">
-              <div
-                style="width: 48px; height: 48px; border-radius: 50%; background: linear-gradient(135deg, var(--accent-color) 0%, var(--highlight-color) 100%); display: flex; align-items: center; justify-content: center; font-weight: 500; color: #020617; font-family: var(--font-heading); font-size: 0.9rem;">
-                DC
-              </div>
+              <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=120&h=120&q=80" 
+                   alt="David Chen" 
+                   style="width: 48px; height: 48px; border-radius: 50%; object-fit: cover; border: 2px solid var(--accent-color);">
               <div>
                 <h5 style="margin: 0; font-size: 0.95rem; font-family: var(--font-heading); font-weight: 500;">David
                   Chen</h5>

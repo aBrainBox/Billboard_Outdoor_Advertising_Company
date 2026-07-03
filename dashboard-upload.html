@@ -517,20 +517,6 @@
         </div>
       </nav>
       
-      <div class="sidebar-footer">
-        <div class="sidebar-user">
-          <div class="user-avatar">
-            <i class="bi bi-person-circle"></i>
-          </div>
-          <div class="user-info">
-            <span class="user-name">John Doe</span>
-            <span class="user-role">Advertiser Hub</span>
-          </div>
-          <a href="login.html" class="logout-btn" title="Logout">
-            <i class="bi bi-box-arrow-right"></i>
-          </a>
-        </div>
-      </div>
     </aside>
     
     <!-- Sidebar Overlay for Mobile -->
@@ -555,6 +541,23 @@
             <i class="bi bi-moon-stars-fill"></i>
           </button>
           <button id="rtl-toggle-btn" class="theme-toggle-btn" aria-label="Toggle RTL Layout">RTL</button>
+          
+          <div class="topbar-user-dropdown-wrapper">
+            <div class="topbar-user d-flex align-items-center gap-2 ps-2 border-start" style="border-color: var(--border-color) !important;">
+              <div class="user-avatar" style="width: 32px; height: 32px; border-radius: 50%; background: rgba(56,189,248,0.15); color: var(--accent-color); display: flex; align-items: center; justify-content: center; font-size: 1rem; border: 1px solid rgba(56,189,248,0.3);">
+                <i class="bi bi-person-circle"></i>
+              </div>
+            </div>
+            <div class="topbar-user-dropdown">
+              <div style="margin-bottom: 0.75rem; border-bottom: 1px solid var(--border-color); padding-bottom: 0.5rem;">
+                <span class="user-name" style="font-size: 0.85rem; font-weight: 600; display: block; color: var(--text-primary); margin-bottom: 0.15rem;">John Doe</span>
+                <span class="user-role" style="font-size: 0.7rem; color: var(--text-muted); display: block;">Advertiser</span>
+              </div>
+              <a href="login.html" style="font-size: 0.8rem; color: #EF4444; text-decoration: none; display: flex; align-items: center; gap: 0.5rem;">
+                <i class="bi bi-box-arrow-right"></i> Logout
+              </a>
+            </div>
+          </div>
         </div>
       </header>
       

@@ -561,8 +561,10 @@ textarea.form-control {
 .hero-sec {
   position: relative;
   overflow: hidden;
-  padding: 5rem 0;
-  background: radial-gradient(circle at 80% 20%, rgba(37, 99, 235, 0.05) 0%, transparent 50%);
+  padding: 6.5rem 0;
+  background-image: linear-gradient(135deg, rgba(255, 255, 255, 0.88) 0%, rgba(248, 250, 252, 0.94) 100%), url('https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=1920&q=80');
+  background-size: cover;
+  background-position: center;
 }
 
 .hero-title {
@@ -2160,4 +2162,63 @@ html[dir="rtl"] .table th {
 
 html[dir="rtl"] .text-end {
   text-align: left !important;
+}
+
+/* Dashboard User Header Dropdown */
+.topbar-user-dropdown-wrapper {
+  position: relative;
+  display: inline-block;
+}
+
+.topbar-user {
+  cursor: pointer;
+}
+
+.topbar-user-dropdown {
+  position: absolute;
+  top: 100%;
+  right: 0;
+  background-color: var(--surface-color);
+  border: 1px solid var(--border-color);
+  border-radius: var(--card-radius);
+  min-width: 180px;
+  padding: 1rem;
+  box-shadow: var(--card-shadow-lg);
+  display: none;
+  z-index: 1100;
+  text-align: left;
+  line-height: 1.5;
+  margin-top: 0.5rem;
+}
+
+/* RTL adjustment */
+html[dir="rtl"] .topbar-user-dropdown {
+  right: auto;
+  left: 0;
+  text-align: right;
+}
+
+.topbar-user-dropdown-wrapper:hover .topbar-user-dropdown {
+  display: block !important;
+}
+
+.topbar-user-dropdown a:hover {
+  opacity: 0.8;
+}
+
+/* Custom Unique Billboard Brand Icon override */
+.bi-broadcast::before {
+  content: "" !important;
+}
+.bi-broadcast {
+  display: inline-block;
+  width: 1.35rem;
+  height: 1.35rem;
+  vertical-align: middle;
+  margin-right: 6px;
+  background-color: var(--accent-color);
+  mask: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><rect x='2' y='3' width='20' height='12' rx='2'/><path d='M12 12V8'/><circle cx='12' cy='8' r='1.5' fill='black'/><path d='M7 15l-2 6M17 15l2 6M12 15v6'/></svg>") no-repeat center;
+  -webkit-mask: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><rect x='2' y='3' width='20' height='12' rx='2'/><path d='M12 12V8'/><circle cx='12' cy='8' r='1.5' fill='black'/><path d='M7 15l-2 6M17 15l2 6M12 15v6'/></svg>") no-repeat center;
+  mask-size: contain;
+  -webkit-mask-size: contain;
 }

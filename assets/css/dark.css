@@ -10,7 +10,7 @@ html[data-theme="dark"] {
   
   --text-primary: #E2E8F0;
   --text-secondary: #94A3B8;
-  --text-muted: #475569;
+  --text-muted: #7C8BA1;
   
   --glass-bg: rgba(11, 17, 32, 0.7);
   --glass-border: rgba(255, 255, 255, 0.06);
@@ -89,4 +89,20 @@ html[data-theme="dark"] .grid-dot-pattern {
 html[data-theme="dark"] .map-marker-pin {
   background-color: var(--accent-color);
   box-shadow: 0 0 10px var(--accent-color), 0 0 20px var(--accent-color);
+}
+
+/* Button overrides in Dark Mode */
+html[data-theme="dark"] .btn-secondary {
+  background-color: rgba(255, 255, 255, 0.05);
+  border-color: rgba(255, 255, 255, 0.15);
+  color: var(--text-primary);
+}
+html[data-theme="dark"] .btn-secondary:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+  border-color: var(--accent-color);
+}
+
+/* Hero background image dark theme override */
+html[data-theme="dark"] .hero-sec {
+  background-image: linear-gradient(135deg, rgba(2, 6, 23, 0.88) 0%, rgba(9, 13, 22, 0.94) 100%), url('https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=1920&q=80') !important;
 }

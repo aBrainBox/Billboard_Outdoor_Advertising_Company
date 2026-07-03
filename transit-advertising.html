@@ -38,6 +38,9 @@
             </div>
           </li>
           <li class="nav-item">
+            <a href="about.html" class="nav-link">About Us</a>
+          </li>
+          <li class="nav-item">
             <a href="inventory.html" class="nav-link">Inventory</a>
           </li>
           <li class="nav-item">
@@ -62,7 +65,7 @@
           </button>
           <button id="rtl-toggle-btn" class="theme-toggle-btn" aria-label="Toggle RTL Layout">RTL</button>
           <a href="login.html" class="btn btn-secondary btn-sm d-none d-md-inline-flex">Login</a>
-          <a href="signup.html" class="btn btn-highlight btn-sm glow-btn"><i class="bi bi-person-plus"></i> Signup</a>
+          <a href="signup.html" class="btn btn-highlight btn-sm glow-btn">Signup</a>
         </div>
       </div>
     </div>
@@ -82,10 +85,63 @@
     <div class="container">
       <div class="row align-items-center gy-5 mb-5">
         <div class="col-lg-6">
-          <div class="card glass-panel glow-card p-2">
-            <div class="card-img-wrapper" style="aspect-ratio: 16/10; border-radius: 8px;">
-              <!-- Using the same fallback structure for transit shelter -->
-              <img src="assets/images/inventory/transit-bus.png" alt="Bus Shelter Advertising Placements" class="card-img" onerror="this.src='data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%22800%22 height=%22500%22 style=%22background:%230b1120;%22><text x=%2250%25%22 y=%2250%25%22 fill=%22%2338bdf8%22 font-size=%2224%22 text-anchor=%22middle%22>Bus Shelter Advertising</text></svg>'">
+          <div class="card glass-panel glow-card p-2" style="border-radius: var(--card-radius);">
+            <div class="card-img-wrapper" style="aspect-ratio: 16/10; border-radius: 8px; background: linear-gradient(135deg, #020617 0%, #0f172a 100%); display: flex; flex-direction: column; padding: 1.5rem; justify-content: space-between; overflow: hidden; position: relative;">
+              <div class="grid-dot-pattern" style="opacity: 0.15;"></div>
+              
+              <!-- Mock Header -->
+              <div class="d-flex justify-content-between align-items-center mb-2" style="position: relative; z-index: 2;">
+                <div class="d-flex align-items-center gap-2">
+                  <i class="bi bi-broadcast-pin" style="color: var(--accent-color);"></i>
+                  <span style="font-size: 0.7rem; color: var(--text-secondary); font-family: monospace; letter-spacing: 0.5px;">geofence_network_node_4</span>
+                </div>
+                <span class="badge" style="background: rgba(56, 189, 248, 0.1); color: var(--accent-color); font-size: 0.65rem; border-radius: 4px; padding: 0.25rem 0.5rem; font-weight: 600;">GEOFENCED</span>
+              </div>
+
+              <!-- Main Panel Layout -->
+              <div class="row g-2 align-items-center" style="flex-grow: 1; position: relative; z-index: 2; margin: 0;">
+                <!-- Radar Circle Visual (col-5) -->
+                <div class="col-5" style="padding-left: 0; display: flex; align-items: center; justify-content: center;">
+                  <div style="width: 100px; height: 100px; border-radius: 50%; border: 1px solid rgba(56, 189, 248, 0.2); display: flex; align-items: center; justify-content: center; position: relative; background: rgba(56,189,248,0.01);">
+                    <!-- Pulsing center node -->
+                    <div style="width: 12px; height: 12px; border-radius: 50%; background: #38BDF8; box-shadow: 0 0 10px #38BDF8; position: relative; z-index: 2;"></div>
+                    <style>
+                      @keyframes radarPulse {
+                        0% { transform: scale(0.6); opacity: 1; }
+                        100% { transform: scale(1.6); opacity: 0; }
+                      }
+                      .radar-ring {
+                        position: absolute;
+                        width: 100%;
+                        height: 100%;
+                        border-radius: 50%;
+                        border: 1px solid rgba(56, 189, 248, 0.4);
+                        animation: radarPulse 3s infinite linear;
+                      }
+                    </style>
+                    <div class="radar-ring"></div>
+                    <div class="radar-ring" style="animation-delay: 1.5s;"></div>
+                  </div>
+                </div>
+
+                <!-- Stats list (col-7) -->
+                <div class="col-7" style="padding-right: 0; display: flex; flex-direction: column; gap: 0.5rem; justify-content: center;">
+                  <div class="p-2" style="background: rgba(255,255,255,0.02); border: 1px solid rgba(255,255,255,0.05); border-radius: 6px;">
+                    <div style="font-size: 0.65rem; color: var(--text-secondary); text-transform: uppercase;">Average Dwell Time</div>
+                    <div style="font-size: 0.95rem; font-weight: 700; color: var(--text-primary);">6.4 Minutes</div>
+                  </div>
+                  <div class="p-2" style="background: rgba(255,255,255,0.02); border: 1px solid rgba(255,255,255,0.05); border-radius: 6px;">
+                    <div style="font-size: 0.65rem; color: var(--text-secondary); text-transform: uppercase;">Commuter Repetition</div>
+                    <div style="font-size: 0.95rem; font-weight: 700; color: #34A853;">14.5x/month</div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Footer Node Status -->
+              <div class="d-flex justify-content-between align-items-center mt-2 pt-2" style="border-top: 1px solid rgba(255,255,255,0.05); position: relative; z-index: 2; font-size: 0.65rem; color: var(--text-secondary);">
+                <span><i class="bi bi-wifi" style="color: #38BDF8; font-size: 0.75rem;"></i> Smart Sensor Hub Active</span>
+                <span>Reach: 92% Recall Index</span>
+              </div>
             </div>
           </div>
         </div>
@@ -167,6 +223,70 @@
             </p>
             <div style="font-size: 0.8rem; background: rgba(56, 189, 248, 0.08); color: var(--accent-color); padding: 0.4rem 0.8rem; border-radius: 6px; font-weight: 500; display: inline-block; margin-top: auto;">
               Audience: High net-worth
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Commuter Audience Demographics Section -->
+  <section style="padding: 5rem 0 var(--spacing-lg) 0; background: linear-gradient(180deg, transparent 0%, var(--surface-color) 100%);">
+    <div class="container">
+      <div class="section-title-wrapper text-center mb-5">
+        <span class="section-subtitle">Commuter Profiles</span>
+        <h2 class="section-title">Commuter Audience Demographics & Reach</h2>
+        <p class="section-desc" style="max-width: 600px; margin: 0 auto;">Our transit placements reach diverse, active, and high-purchasing cohorts on their daily journeys.</p>
+      </div>
+
+      <div class="row g-4 justify-content-center">
+        <!-- Stat Card 1 -->
+        <div class="col-lg-4 col-md-6">
+          <div class="card p-4 h-100" style="background-color: var(--bg-color); border: 1px solid var(--border-color);">
+            <h4 style="font-family: var(--font-heading); font-size: 1.25rem; margin-bottom: 1rem;"><i class="bi bi-people-fill" style="color: var(--accent-color);"></i> Active Age Profile</h4>
+            <p style="color: var(--text-secondary); font-size: 0.9rem; margin-bottom: 1.5rem;">
+              The core commuter segment consists of working professionals, students, and urban builders who travel daily.
+            </p>
+            <div class="mb-2 d-flex justify-content-between" style="font-size: 0.8rem; font-weight: 500;">
+              <span>Age 18 - 45 (Prime Buyers)</span>
+              <span style="color: var(--accent-color);">68%</span>
+            </div>
+            <div class="progress" style="height: 6px; background-color: var(--border-color); border-radius: 3px; overflow: hidden;">
+              <div class="progress-bar" role="progressbar" style="width: 68%; background-color: var(--accent-color);" aria-valuenow="68" aria-valuemin="0" aria-valuemax="100"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Stat Card 2 -->
+        <div class="col-lg-4 col-md-6">
+          <div class="card p-4 h-100" style="background-color: var(--bg-color); border: 1px solid var(--border-color);">
+            <h4 style="font-family: var(--font-heading); font-size: 1.25rem; margin-bottom: 1rem;"><i class="bi bi-wallet2" style="color: var(--accent-color);"></i> Household Income</h4>
+            <p style="color: var(--text-secondary); font-size: 0.9rem; margin-bottom: 1.5rem;">
+              Airport and express subway line routes capture high-earning corporate decision makers and frequent flyers.
+            </p>
+            <div class="mb-2 d-flex justify-content-between" style="font-size: 0.8rem; font-weight: 500;">
+              <span>HH Income &gt; $85,000</span>
+              <span style="color: var(--accent-color);">54%</span>
+            </div>
+            <div class="progress" style="height: 6px; background-color: var(--border-color); border-radius: 3px; overflow: hidden;">
+              <div class="progress-bar" role="progressbar" style="width: 54%; background-color: var(--accent-color);" aria-valuenow="54" aria-valuemin="0" aria-valuemax="100"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Stat Card 3 -->
+        <div class="col-lg-4 col-md-6">
+          <div class="card p-4 h-100" style="background-color: var(--bg-color); border: 1px solid var(--border-color);">
+            <h4 style="font-family: var(--font-heading); font-size: 1.25rem; margin-bottom: 1rem;"><i class="bi bi-repeat" style="color: var(--accent-color);"></i> Travel Frequency</h4>
+            <p style="color: var(--text-secondary); font-size: 0.9rem; margin-bottom: 1.5rem;">
+              Daily repeats build high frequency. Routine paths reinforce brand messaging repeatedly throughout the month.
+            </p>
+            <div class="mb-2 d-flex justify-content-between" style="font-size: 0.8rem; font-weight: 500;">
+              <span>15+ Commutes per Month</span>
+              <span style="color: var(--accent-color);">72%</span>
+            </div>
+            <div class="progress" style="height: 6px; background-color: var(--border-color); border-radius: 3px; overflow: hidden;">
+              <div class="progress-bar" role="progressbar" style="width: 72%; background-color: var(--accent-color);" aria-valuenow="72" aria-valuemin="0" aria-valuemax="100"></div>
             </div>
           </div>
         </div>

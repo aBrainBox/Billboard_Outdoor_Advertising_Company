@@ -41,6 +41,9 @@
             </div>
           </li>
           <li class="nav-item">
+            <a href="about.html" class="nav-link">About Us</a>
+          </li>
+          <li class="nav-item">
             <a href="inventory.html" class="nav-link">Inventory</a>
           </li>
           <li class="nav-item">
@@ -65,7 +68,7 @@
           </button>
           <button id="rtl-toggle-btn" class="theme-toggle-btn" aria-label="Toggle RTL Layout">RTL</button>
           <a href="login.html" class="btn btn-secondary btn-sm d-none d-md-inline-flex">Login</a>
-          <a href="signup.html" class="btn btn-highlight btn-sm glow-btn"><i class="bi bi-person-plus"></i> Signup</a>
+          <a href="signup.html" class="btn btn-highlight btn-sm glow-btn">Signup</a>
         </div>
       </div>
     </div>
@@ -92,15 +95,70 @@
         </div>
         <div class="col-lg-6">
           <div class="card glass-panel glow-card fade-up-init p-2" style="border-radius: var(--card-radius);">
-            <div class="card-img-wrapper" style="border-radius: var(--card-radius); aspect-ratio: 16/10;">
-              <img src="assets/images/hero/hero-main.jpg" alt="Times Square Digital Placements" class="card-img"
-                onerror="this.src='data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%22800%22 height=%22500%22 style=%22background:%230b1120;%22><text x=%2250%25%22 y=%2250%25%22 fill=%22%2338bdf8%22 font-size=%2224%22 font-family=%22sans-serif%22 text-anchor=%22middle%22>Digital Billboard Placements</text></svg>'">
-              <div
-                style="position: absolute; bottom: 15px; left: 15px; background: rgba(2,6,23,0.85); backdrop-filter: blur(8px); padding: 0.5rem 1rem; border-radius: 8px; border: 1px solid rgba(255,255,255,0.1);">
+            <div class="card-img-wrapper" style="border-radius: var(--card-radius); aspect-ratio: 16/10; background: linear-gradient(135deg, #090d16 0%, #111827 100%); display: flex; flex-direction: column; padding: 1.5rem; justify-content: space-between; overflow: hidden; position: relative;">
+              <!-- Background grid and accent light -->
+              <div class="grid-dot-pattern" style="opacity: 0.15;"></div>
+              <div style="position: absolute; top: -50px; right: -50px; width: 150px; height: 150px; background: radial-gradient(circle, rgba(56,189,248,0.2) 0%, transparent 70%); filter: blur(20px);"></div>
+              
+              <!-- Mock Header -->
+              <div class="d-flex justify-content-between align-items-center mb-3" style="position: relative; z-index: 2;">
                 <div class="d-flex align-items-center gap-2">
-                  <span class="pulsing-dot"></span>
-                  <span style="font-size: 0.8rem; font-weight: 500; color: #FFFFFF;">Live: Times Square Screen 4B</span>
+                  <div style="width: 10px; height: 10px; border-radius: 50%; background-color: #EA4335;"></div>
+                  <div style="width: 10px; height: 10px; border-radius: 50%; background-color: #FBBC05;"></div>
+                  <div style="width: 10px; height: 10px; border-radius: 50%; background-color: #34A853;"></div>
+                  <span style="font-size: 0.75rem; color: var(--text-secondary); margin-left: 0.5rem; font-family: monospace; letter-spacing: 0.5px;">advantage_planner_v2.0</span>
                 </div>
+                <span class="badge" style="background: rgba(56, 189, 248, 0.1); color: var(--accent-color); font-size: 0.7rem; border-radius: 4px; padding: 0.3rem 0.6rem; font-weight: 600;">ACTIVE PLAN</span>
+              </div>
+
+              <!-- Main Dashboard Area -->
+              <div class="row g-3" style="flex-grow: 1; position: relative; z-index: 2; margin: 0;">
+                <!-- Main Chart (col-8) -->
+                <div class="col-8" style="padding-left: 0;">
+                  <div class="h-100 p-3" style="background: rgba(255,255,255,0.02); border: 1px solid rgba(255,255,255,0.06); border-radius: 8px; display: flex; flex-direction: column; justify-content: space-between;">
+                    <div class="d-flex justify-content-between align-items-center">
+                      <span style="font-size: 0.75rem; font-weight: 600; color: var(--text-secondary);">Impressions Reach (Weekly)</span>
+                      <span style="font-size: 0.7rem; color: #34A853; font-weight: 500;"><i class="bi bi-arrow-up-short"></i> 14.2%</span>
+                    </div>
+                    <!-- Custom SVG Line Graph -->
+                    <div style="height: 100px; margin-top: 0.5rem; display: flex; align-items: flex-end; position: relative;">
+                      <svg viewBox="0 0 100 40" width="100%" height="100%" preserveAspectRatio="none">
+                        <defs>
+                          <linearGradient id="chartGlow" x1="0" y1="0" x2="0" y2="1">
+                            <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.3"/>
+                            <stop offset="100%" stop-color="#38BDF8" stop-opacity="0.0"/>
+                          </linearGradient>
+                        </defs>
+                        <path d="M 0 35 Q 15 25 30 28 T 60 15 T 90 8 T 100 5 L 100 40 L 0 40 Z" fill="url(#chartGlow)" />
+                        <path d="M 0 35 Q 15 25 30 28 T 60 15 T 90 8 T 100 5" fill="none" stroke="#38BDF8" stroke-width="1.5" />
+                        <circle cx="60" cy="15" r="2" fill="#38BDF8" />
+                        <circle cx="90" cy="8" r="2" fill="#38BDF8" />
+                      </svg>
+                      <!-- Pulsing Node on Active Peak -->
+                      <div class="pulsing-dot" style="position: absolute; top: 12%; left: 90%; transform: translate(-50%, -50%);"></div>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Side stats (col-4) -->
+                <div class="col-4 d-flex flex-column gap-2" style="padding-right: 0;">
+                  <div class="p-3" style="background: rgba(255,255,255,0.02); border: 1px solid rgba(255,255,255,0.06); border-radius: 8px; flex-grow: 1; display: flex; flex-direction: column; justify-content: center;">
+                    <span style="font-size: 0.65rem; text-transform: uppercase; color: var(--text-secondary); letter-spacing: 0.5px; font-weight: 500;">EST. REACH</span>
+                    <h4 style="font-family: var(--font-heading); font-size: 1.15rem; font-weight: 700; margin: 0.25rem 0; color: var(--text-primary);">1,480K</h4>
+                    <span style="font-size: 0.6rem; color: var(--text-secondary); font-weight: 500;">Commuters/week</span>
+                  </div>
+                  <div class="p-3" style="background: rgba(255,255,255,0.02); border: 1px solid rgba(255,255,255,0.06); border-radius: 8px; flex-grow: 1; display: flex; flex-direction: column; justify-content: center;">
+                    <span style="font-size: 0.65rem; text-transform: uppercase; color: var(--text-secondary); letter-spacing: 0.5px; font-weight: 500;">MATCH RATE</span>
+                    <h4 style="font-family: var(--font-heading); font-size: 1.15rem; font-weight: 700; margin: 0.25rem 0; color: var(--text-primary);">94.8%</h4>
+                    <span style="font-size: 0.6rem; color: #38BDF8; font-weight: 500;">Demographic Match</span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Footer Bar -->
+              <div class="d-flex justify-content-between align-items-center mt-3 pt-2" style="border-top: 1px solid rgba(255,255,255,0.05); position: relative; z-index: 2; font-size: 0.7rem; color: var(--text-secondary);">
+                <span class="d-flex align-items-center gap-1"><i class="bi bi-clock-history"></i> Auto-Sync: 2m ago</span>
+                <span class="d-flex align-items-center gap-1" style="color: #38BDF8;"><i class="bi bi-check-circle-fill"></i> Geofencing Ready</span>
               </div>
             </div>
           </div>
@@ -155,8 +213,26 @@
         <div class="col-md-4">
           <div class="card h-100 glow-card">
             <div class="card-img-wrapper">
-              <img src="assets/images/inventory/billboard-digital.png" alt="Digital Bulletins" class="card-img"
-                onerror="this.src='data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%22400%22 height=%22250%22 style=%22background:%230b1120;%22><text x=%2250%25%22 y=%2250%25%22 fill=%22%2338bdf8%22 font-size=%2218%22 text-anchor=%22middle%22>Digital Bulletins</text></svg>'">
+              <svg width="100%" height="100%" viewBox="0 0 400 250" style="background: linear-gradient(135deg, #0f172a 0%, #1e1b4b 100%); display: block; border-radius: 8px 8px 0 0;">
+                <defs>
+                  <linearGradient id="neonGlow1" x1="0%" y1="0%" x2="100%" y2="100%">
+                    <stop offset="0%" stop-color="#38bdf8"/>
+                    <stop offset="100%" stop-color="#818cf8"/>
+                  </linearGradient>
+                </defs>
+                <rect x="30" y="30" width="340" height="190" rx="12" fill="#020617" stroke="rgba(255,255,255,0.06)" stroke-width="2"/>
+                <!-- Simulated video content screen -->
+                <rect x="42" y="42" width="316" height="166" rx="8" fill="url(#neonGlow1)" opacity="0.15"/>
+                <!-- Glow screen grid lines -->
+                <path d="M42 90 H358 M42 160 H358 M140 42 V208 M260 42 V208" stroke="rgba(56, 189, 248, 0.15)" stroke-width="1"/>
+                <!-- Active play indicator and signal waves -->
+                <circle cx="200" cy="125" r="30" fill="rgba(56,189,248,0.1)"/>
+                <polygon points="195,115 195,135 212,125" fill="#38bdf8"/>
+                <circle cx="200" cy="125" r="40" fill="none" stroke="#38bdf8" stroke-width="1.5" opacity="0.4">
+                  <animate attributeName="r" values="30;50" dur="3s" repeatCount="indefinite" />
+                  <animate attributeName="opacity" values="0.8;0" dur="3s" repeatCount="indefinite" />
+                </circle>
+              </svg>
             </div>
             <div class="card-body">
               <h4 style="margin-bottom: 0.75rem;">Digital Screens</h4>
@@ -170,8 +246,24 @@
         <div class="col-md-4">
           <div class="card h-100 glow-card">
             <div class="card-img-wrapper">
-              <img src="assets/images/inventory/billboard-highway.png" alt="Highway Bulletins" class="card-img"
-                onerror="this.src='data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%22400%22 height=%22250%22 style=%22background:%230b1120;%22><text x=%2250%25%22 y=%2250%25%22 fill=%22%2338bdf8%22 font-size=%2218%22 text-anchor=%22middle%22>Digital Bulletins</text></svg>'">
+              <svg width="100%" height="100%" viewBox="0 0 400 250" style="background: linear-gradient(135deg, #090d16 0%, #0c1c2e 100%); display: block; border-radius: 8px 8px 0 0;">
+                <defs>
+                  <linearGradient id="neonGlow2" x1="0%" y1="0%" x2="100%" y2="100%">
+                    <stop offset="0%" stop-color="#34d399"/>
+                    <stop offset="100%" stop-color="#059669"/>
+                  </linearGradient>
+                </defs>
+                <!-- Steel pole structure -->
+                <rect x="195" y="140" width="10" height="85" fill="#1e293b"/>
+                <polygon points="170,225 230,225 210,140 190,140" fill="#1e293b" opacity="0.8"/>
+                <!-- Main billboard board -->
+                <rect x="40" y="30" width="320" height="140" rx="6" fill="#020617" stroke="rgba(255,255,255,0.06)" stroke-width="2"/>
+                <rect x="50" y="40" width="300" height="120" rx="4" fill="url(#neonGlow2)" opacity="0.1"/>
+                <path d="M50 80 H350 M50 120 H350" stroke="rgba(52, 211, 153, 0.15)" stroke-width="1"/>
+                <!-- Scenic route representation line -->
+                <path d="M 60 130 C 120 80, 280 80, 340 130" fill="none" stroke="#34d399" stroke-width="2" />
+                <circle cx="200" cy="105" r="3" fill="#34d399" />
+              </svg>
             </div>
             <div class="card-body">
               <h4 style="margin-bottom: 0.75rem;">Roadside Bulletins</h4>
@@ -185,8 +277,27 @@
         <div class="col-md-4">
           <div class="card h-100 glow-card">
             <div class="card-img-wrapper">
-              <img src="assets/images/inventory/transit-bus.png" alt="Transit Advertising" class="card-img"
-                onerror="this.src='data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%22400%22 height=%22250%22 style=%22background:%230b1120;%22><text x=%2250%25%22 y=%2250%25%22 fill=%22%2338bdf8%22 font-size=%2218%22 text-anchor=%22middle%22>Transit Advertising</text></svg>'">
+              <svg width="100%" height="100%" viewBox="0 0 400 250" style="background: linear-gradient(135deg, #0b1120 0%, #1e293b 100%); display: block; border-radius: 8px 8px 0 0;">
+                <defs>
+                  <linearGradient id="neonGlow3" x1="0%" y1="0%" x2="100%" y2="100%">
+                    <stop offset="0%" stop-color="#f43f5e"/>
+                    <stop offset="100%" stop-color="#e11d48"/>
+                  </linearGradient>
+                </defs>
+                <!-- Urban transit shelter outline -->
+                <rect x="60" y="40" width="280" height="160" rx="10" fill="#020617" stroke="rgba(255,255,255,0.06)" stroke-width="2"/>
+                <rect x="75" y="55" width="130" height="130" rx="6" fill="url(#neonGlow3)" opacity="0.1"/>
+                <!-- Radar visual inside shelter screen -->
+                <circle cx="140" cy="120" r="20" fill="none" stroke="#f43f5e" stroke-width="1.5" opacity="0.3"/>
+                <circle cx="140" cy="120" r="35" fill="none" stroke="#f43f5e" stroke-width="1" stroke-dasharray="3 3" opacity="0.5"/>
+                <!-- Detail stats column -->
+                <rect x="220" y="55" width="100" height="35" rx="4" fill="rgba(255,255,255,0.02)" stroke="rgba(255,255,255,0.06)"/>
+                <circle cx="235" cy="72" r="4" fill="#f43f5e"/>
+                <rect x="250" y="69" width="55" height="6" rx="2" fill="var(--text-secondary)" opacity="0.5"/>
+                <rect x="220" y="100" width="100" height="35" rx="4" fill="rgba(255,255,255,0.02)" stroke="rgba(255,255,255,0.06)"/>
+                <circle cx="235" cy="117" r="4" fill="#f43f5e"/>
+                <rect x="250" y="114" width="55" height="6" rx="2" fill="var(--text-secondary)" opacity="0.5"/>
+              </svg>
             </div>
             <div class="card-body">
               <h4 style="margin-bottom: 0.75rem;">Transit Networks</h4>
