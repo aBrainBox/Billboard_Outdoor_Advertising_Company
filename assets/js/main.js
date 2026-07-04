@@ -104,6 +104,14 @@ document.addEventListener('DOMContentLoaded', () => {
       mobileActions.appendChild(clonedRtl);
     }
 
+    const loginBtn = desktopActions.querySelector('a[href="login.html"]');
+
+    if (loginBtn) {
+      const clonedLogin = loginBtn.cloneNode(true);
+      clonedLogin.className = 'btn btn-outline w-100';
+      mobileActions.appendChild(clonedLogin);
+    }
+
     if (signupBtn) {
       const clonedSignup = signupBtn.cloneNode(true);
       clonedSignup.className = 'btn btn-highlight w-100';
